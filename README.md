@@ -50,10 +50,22 @@ Full-stack engineer with 10 years building and running web products. These days 
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
       <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS" />
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Máximo Puntaje</h3>
+      <sub>ICFES test-prep platform (Colombia) · client project · private code</sub>
+      <p>Practice exams and live quiz games for students preparing for Colombia’s national exam. I built the real-time game server in Elixir/Phoenix (rooms, players and live questions), worked on the React PWA and made changes to the Laravel web app and API.</p>
+      <img src="https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white" alt="Elixir" />
+      <img src="https://img.shields.io/badge/Phoenix-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white" alt="Phoenix" />
+      <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+    </td>
     <td width="50%" valign="top">
       <h3>🧾 Tefy IA</h3>
       <sub>🥉 3rd place · Techstars Startup Weekend Cali 2025</sub>
@@ -61,7 +73,9 @@ Full-stack engineer with 10 years building and running web products. These days 
       <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
       <img src="https://img.shields.io/badge/LLM-6E40C9?style=flat-square" alt="LLM" />
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🃏 <a href="https://github.com/davidvanegas7/flashcards">PodCards</a></h3>
       <sub>Open source</sub>
       <p>Flashcards with AI-generated content.</p>
