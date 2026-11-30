@@ -123,6 +123,7 @@ Full-stack engineer with 10 years building and running web products. These days 
 
 - Organizer, coach and sponsor of **Rails Girls Cali** since 2017
 - Mentor at **Django Girls Colombia** (2025)
+- Speaker at **React Cali**: “Mis primeros pasos en React” (My first steps in React)
 
 ## 📫 Let's talk
 
